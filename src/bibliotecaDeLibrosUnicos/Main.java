@@ -18,9 +18,9 @@ public class Main {
 
         // 1. Agregar libros
         biblioteca.agregarLibro("Cien años de soledad");
-        biblioteca.agregarLibro("Don Quijote");
+        biblioteca.agregarLibro("Orgullo y prejuicio");
         biblioteca.agregarLibro("El Principito");
-        biblioteca.agregarLibro("Don Quijote"); // repetido
+        biblioteca.agregarLibro("Orgullo y prejuicio");
 
         // 2. Mostrar libros
         biblioteca.mostrarLibros();

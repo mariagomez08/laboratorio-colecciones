@@ -8,14 +8,14 @@ public class Main {
 
         // Agregar tareas
         lista.agregarTarea("Hacer ejercicio");
-        lista.agregarTarea("Estudiar Java");
-        lista.agregarTarea("Comprar comida");
+        lista.agregarTarea("Regar las plantas");
+        lista.agregarTarea("Hacer mercado");
 
         // Mostrar tareas
         lista.mostrarTareas();
 
         // Completar una tarea
-        lista.completarTarea("Comprar comida");
+        lista.completarTarea("Regar las plantas");
 
         // Mostrar nuevamente
         lista.mostrarTareas();
